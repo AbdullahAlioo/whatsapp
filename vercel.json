@@ -7,12 +7,14 @@
     },
     {
       "src": "static/**",
+      "src": "templates/**",
       "use": "@vercel/static"
     }
   ],
   "routes": [
     {
       "src": "/static/(.*)",
+      "src": "templates/(.*)",
       "dest": "/static/$1"
     },
     {
@@ -23,4 +25,5 @@
   "env": {
     "PYTHON_VERSION": "3.9"
   }
+
 }
